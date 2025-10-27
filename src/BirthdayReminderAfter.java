@@ -95,7 +95,7 @@ class Friend {
 
         if (birthDate.getMonth() == today.getMonth() &&
                 birthDate.getDayOfMonth() == today.getDayOfMonth()) {
-            System.out.println("Hari ini ulang tahun " + name + "! ");
+            System.out.println("Yey hari ini adalah hari ulang tahun " + name + "! ");
         } else {
             System.out.println("Bukan hari ulang tahun " + name + ".");
         }
